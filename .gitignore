@@ -1,0 +1,17 @@
+node_modules/
+.pnpm-store/
+dist/
+build/
+storybook-static/
+coverage/
+target/
+**/src-tauri/gen/
+.turbo/
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+*.log
+.env*
