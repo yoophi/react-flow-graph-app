@@ -16,3 +16,8 @@
 
 - Write project documentation in Korean with English file names.
 - Use Mermaid syntax for every diagram or graph in documentation.
+
+<!-- SPECKIT START -->
+For additional context about technologies to be used, project structure,
+shell commands, and other important information, read `specs/001-graph-data-contract/plan.md`.
+<!-- SPECKIT END -->
