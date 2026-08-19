@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "metadata": {
+    "title": "React Flow Graph App delivery phases",
+    "description": "Issue #1의 권장 작업 Phase와 실행 의존성"
+  },
+  "nodes": [
+    {
+      "id": "phase-1",
+      "label": "Phase 1 — Data contract and fixtures",
+      "description": "JSON v1 계약, 검증 규칙, 현재 프로젝트 샘플 데이터를 제공한다.",
+      "category": "delivery-phase",
+      "status": "complete"
+    },
+    {
+      "id": "phase-2",
+      "label": "Phase 2 — Rust resource adapter",
+      "description": "번들 resource를 hexagonal port와 adapter를 통해 읽는다.",
+      "category": "delivery-phase",
+      "status": "planned"
+    },
+    {
+      "id": "phase-3",
+      "label": "Phase 3 — Mapper, Dagre, and React Flow",
+      "description": "검증된 문서를 배치하고 React Flow canvas에 표시한다.",
+      "category": "delivery-phase",
+      "status": "planned"
+    },
+    {
+      "id": "phase-4",
+      "label": "Phase 4 — Loading and error UX",
+      "description": "로딩, 빈 상태와 수정 가능한 오류 상태를 제공한다.",
+      "category": "delivery-phase",
+      "status": "planned"
+    },
+    {
+      "id": "phase-5",
+      "label": "Phase 5 — External files and measured extensions",
+      "description": "사용자 파일 선택과 측정에 근거한 확장을 추가한다.",
+      "category": "delivery-phase",
+      "status": "planned"
+    }
+  ],
+  "edges": [
+    {
+      "id": "phase-1-blocks-phase-2",
+      "source": "phase-1",
+      "target": "phase-2",
+      "label": "blocks"
+    },
+    {
+      "id": "phase-2-blocks-phase-3",
+      "source": "phase-2",
+      "target": "phase-3",
+      "label": "blocks"
+    },
+    {
+      "id": "phase-3-blocks-phase-4",
+      "source": "phase-3",
+      "target": "phase-4",
+      "label": "blocks"
+    },
+    {
+      "id": "phase-4-blocks-phase-5",
+      "source": "phase-4",
+      "target": "phase-5",
+      "label": "blocks"
+    }
+  ]
+}
